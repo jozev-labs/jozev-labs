@@ -3,7 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>JozEV Labs · Jose Jose Rojas</title>
+<title>Hardware and AI product engineer · JozEV Labs · Jose Jose Rojas</title>
+<meta name="description" content="Hardware and AI product engineer in Amsterdam. I turn the data your product collects into something customers can use: hardware, software, AI and a link to your WhatsApp or email. 15 years at TomTom.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Mono:wght@400;500&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
@@ -235,6 +236,8 @@
 
   .story-body p { margin-bottom: 1.25rem; }
   .story-body strong { color: var(--text); font-weight: 500; }
+  .story-body a { color: var(--text); border-bottom: 1px solid var(--border2); transition: border-color 0.2s; }
+  .story-body a:hover { border-color: var(--accent); }
 
   blockquote {
     border-left: 2px solid var(--accent);
@@ -288,7 +291,7 @@
     margin-bottom: 1.25rem;
   }
 
-  .service-price {
+  .service-tag {
     display: inline-block;
     font-family: var(--mono);
     font-size: 12px;
@@ -298,6 +301,40 @@
     padding: 0.3rem 0.75rem;
     border-radius: 100px;
   }
+
+  /* FORWARD DEPLOYED ENGINEER */
+  .fde-list {
+    margin-top: 2.5rem;
+    border-top: 1px solid var(--border);
+  }
+
+  .fde-row {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 1.5rem;
+    padding: 1.15rem 0;
+    border-bottom: 1px solid var(--border);
+  }
+
+  @media (max-width: 580px) {
+    .fde-row { grid-template-columns: 1fr; gap: 0.35rem; }
+  }
+
+  .fde-row h3 {
+    font-size: 0.95rem;
+    font-weight: 600;
+    line-height: 1.4;
+    color: var(--text);
+  }
+
+  .fde-row p {
+    font-size: 0.95rem;
+    color: var(--muted);
+    line-height: 1.65;
+  }
+
+  .fde-row a { color: var(--text); border-bottom: 1px solid var(--border2); }
+  .fde-row a:hover { border-color: var(--accent); }
 
   /* FIT */
   .fit-grid {
@@ -469,13 +506,14 @@
 
 <!-- HERO -->
 <div class="hero">
-  <p class="hero-label">Solutions Engineering · Amsterdam</p>
-  <h1>You built something real.<br><em>Now sell it</em> to enterprise.</h1>
+  <p class="hero-label">Hardware and AI product engineer · Amsterdam</p>
+  <h1>Turn your data into<br><em>a product customers use.</em></h1>
   <p class="hero-sub">
-    IoT and mobility startups hire me when their product works but enterprise deals keep stalling.
-    I've been on the other side of that table for 15 years —
-    <strong>at TomTom, with OEM customers like Mercedes-Benz and BYD.</strong>
-    I know exactly where it breaks.
+    IoT and mobility companies hire me to turn the data their products collect into something customers can use:
+    AI that makes sense of it, hardware when it's needed, and a link to WhatsApp or email so it reaches their clients.
+    I spent 15 years at TomTom, from SDK engineer to principal technical advisor for OEM customers,
+    <strong>including Mercedes-Benz and BYD.</strong>
+    I build with the customer in the room, not after the fact.
   </p>
   <div class="hero-actions">
     <a href="/portfolio" class="btn-outline">See my work</a>
@@ -515,9 +553,9 @@
       and finally principal-level technical advisory for strategic OEM accounts across Europe and Asia.
     </p>
     <p>
-      I've been in the rooms where enterprise deals get made or lost. I know what a CTO at an automotive OEM
-      actually needs to hear in a technical review. I know why pilots stall at procurement.
-      I know what "we need to see a PoC" really means.
+      I've been in the rooms where enterprise requirements get decided. I know what a CTO at an automotive OEM
+      actually needs to see in a technical review. I know why pilots stall at procurement.
+      I know what "we need to see a PoC" really means. Now I build the PoC myself.
     </p>
 
     <blockquote>
@@ -525,10 +563,11 @@
     </blockquote>
 
     <p>
-      In 2026, I founded JozEV Labs to bring that same discipline to startups —
-      and to build my own: <strong>JozEV is an electric motorcycle brand I'm developing in Amsterdam</strong>,
-      with a proprietary hubless drivetrain and a 2026 prototype target.
-      I'm not just advising on hardware-meets-enterprise. I'm living it.
+      In 2026, I founded JozEV Labs to build products, for others and for myself.
+      <strong>JozEV is an electric motorcycle brand I'm developing in Amsterdam</strong>,
+      with a proprietary hubless drivetrain, now at prototype stage.
+      Around it I build the small things too: an ESP32 cockpit display, a CHAdeMO charger finder for my own car.
+      I'm not just advising on hardware meets software. I'm <a href="/portfolio">building it</a>.
     </p>
   </div>
 </section>
@@ -543,36 +582,76 @@
   <div class="services-grid">
     <div class="service-card">
       <p class="service-num">01</p>
-      <h3>Fractional Principal SE</h3>
+      <h3>Forward deployed engineer</h3>
       <p>
-        I embed with your team 2–3 days a week and own or support your enterprise technical sales motion.
-        Discovery calls, architecture discussions, live demos, PoC delivery — I handle the technical conversation
-        so your AEs can close. Includes a repeatable playbook you keep when we're done.
+        I work inside your team for a set period, next to your engineers and in front of your customers.
+        Discovery calls, technical reviews, live demos and proof-of-concept delivery, plus code that runs in your
+        environment. I turn the data your devices and customers generate into working AI features.
       </p>
-      <span class="service-price">€8,000 / month · 90-day minimum</span>
+      <span class="service-tag">You get: a builder inside your team</span>
     </div>
 
     <div class="service-card">
       <p class="service-num">02</p>
-      <h3>Integration Playbook</h3>
+      <h3>Product prototype</h3>
       <p>
-        Your API or SDK onboarding is costing you deals and support hours.
-        I audit the end-to-end developer and enterprise integration experience,
-        then package it into a documented, repeatable system — demo flow, PoC templates,
-        technical objection guide, and onboarding materials.
+        You have an idea, or a pile of data, and no product yet. I design the parts in 3D and print them,
+        build the board on ESP32 or Arduino, write the embedded code with AI-assisted coding,
+        and add a backend and a web front end.
       </p>
-      <span class="service-price">Fixed project · €8,000–€12,000</span>
+      <span class="service-tag">You get: a working prototype for your customers</span>
     </div>
 
     <div class="service-card">
       <p class="service-num">03</p>
-      <h3>Enterprise GTM Sprint</h3>
+      <h3>AI on your data, delivered to your clients</h3>
       <p>
-        Not sure where your enterprise motion is breaking? In two weeks I audit your pre-sales process,
-        talk to your team, map where deals stall, and hand you a clear prioritised action plan.
-        Fast, focused, no fluff. Good starting point before a longer engagement.
+        I take the data your product already collects and use AI to turn it into alerts, summaries and answers
+        people can act on. Then I connect it to your business WhatsApp or email,
+        so it reaches your clients where they already are.
       </p>
-      <span class="service-price">Flat fee · €2,500</span>
+      <span class="service-tag">You get: insight that reaches customers</span>
+    </div>
+  </div>
+</section>
+
+<hr>
+
+<!-- FORWARD DEPLOYED ENGINEER -->
+<section id="fde">
+  <p class="section-label">Hiring a forward deployed engineer?</p>
+  <h2>What the role asks for,<br><em>and where I've done it.</em></h2>
+  <div class="story-body">
+    <p>
+      Some teams call it forward deployed engineer, customer engineer or AI deployment engineer.
+      It is close to the work I did with OEM customers at TomTom, now with hardware and AI built in.
+    </p>
+  </div>
+
+  <div class="fde-list">
+    <div class="fde-row">
+      <h3>Embed with the customer</h3>
+      <p>Principal technical advisor for strategic OEM accounts across Europe and Asia, working with customers such as Mercedes-Benz and BYD.</p>
+    </div>
+    <div class="fde-row">
+      <h3>Run discovery and technical reviews</h3>
+      <p>Discovery calls, workshops and technical reviews with customer engineers and CTOs, on what they need and why pilots stall.</p>
+    </div>
+    <div class="fde-row">
+      <h3>Build the proof of concept</h3>
+      <p>Demos and proofs of concept for enterprise and car-maker customers at TomTom. Today I build my own end to end: an ESP32 cockpit display, a CHAdeMO charger finder and a virtual fencing dashboard. <a href="/portfolio">See the work</a>.</p>
+    </div>
+    <div class="fde-row">
+      <h3>Write code that ships</h3>
+      <p>I started as a software engineer writing SDK code for Android and iOS, and spent nine years in engineering. Now it is ESP32 firmware, backends and web front ends, written with AI-assisted coding.</p>
+    </div>
+    <div class="fde-row">
+      <h3>Turn customer data into something useful</h3>
+      <p>The work I now focus on: AI that makes sense of device and customer data, delivered to clients over WhatsApp or email.</p>
+    </div>
+    <div class="fde-row">
+      <h3>Make adoption easier</h3>
+      <p>I ran a four-person documentation and enablement team across the EU. Seventeen API engineering teams depended on our work, and new developer onboarding time dropped 40%.</p>
     </div>
   </div>
 </section>
@@ -589,19 +668,18 @@
       <h3>Right fit</h3>
       <ul>
         <li>IoT, mobility, or EV startup with a real product and enterprise ambitions</li>
+        <li>Hiring a forward deployed or customer engineer for a hardware or IoT product</li>
         <li>API or SDK platform that developers aren't adopting fast enough</li>
         <li>Entering Southern Europe or LatAm — need a technical face who speaks the language</li>
         <li>Selling to automotive OEMs, logistics, or fleet operators</li>
-        <li>Strong builders who struggle to translate that into a signed deal</li>
-        <li>Series A or B — past prototype, under pressure to show enterprise traction</li>
+        <li>Device or customer data that nobody has turned into something useful yet</li>
+        <li>Seed to Series B, with a prototype or a product in the field</li>
       </ul>
     </div>
     <div class="fit-col no">
       <h3>Not a fit</h3>
       <ul>
         <li>B2C or consumer product</li>
-        <li>Looking for a full-time hire</li>
-        <li>Early pre-product stage</li>
         <li>Needs a generalist marketing consultant</li>
       </ul>
     </div>
@@ -612,13 +690,13 @@
 <div class="cta-section">
   <p class="section-label">Let's work together</p>
   <h2>Your product deserves<br>to <em>land</em> the way it was built.</h2>
-  <p>No contact forms. No scheduling links. Send me an email and let's talk.</p>
+  <p>Open to contracts and roles in 2027. No contact forms. No scheduling links. Send me an email and let's talk.</p>
   <a href="mailto:josejoserojas@proton.me" class="cta-email">josejoserojas@proton.me</a>
   <p class="cta-note">Available in English · Español · +31 6 198 51260</p>
 </div>
 
 <footer>
-  <span>© 2026 JozEV Labs · Amsterdam</span>
+  <span>© 2027 JozEV Labs · Amsterdam</span>
   <div style="display:flex; gap:1rem; align-items:center; flex-wrap:wrap;">
     <div class="lang-tags">
       <span class="lang-tag">ES native</span>
